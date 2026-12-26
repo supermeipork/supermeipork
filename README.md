@@ -1,25 +1,27 @@
 [![supermeipork · AI applications, Agents, RAG。70 个回归用例里，橙色两格标出第 64、65 项。](assets/trace.svg)](https://github.com/supermeipork/ascend-operator-rag/tree/main/docs/evaluation)
 
-我做 **AI 应用和智能体工具**。改昇腾算子时，先查接口原文，再用评测结果决定补丁去留。　[English](README.en.md)
+我做 **AI 应用和智能体工具**。给昇腾算子写代码时，我希望智能体能指出依据，也能在改坏时退回上一版。　[English](README.en.md)
 
-## 两次漏检，都在循环里
+## 把四个字挪到句首，检索结果就变了
 
-上图展示了 [**Ascend Operator RAG**](https://github.com/supermeipork/ascend-operator-rag) 的 70 个回归用例。橙色两格标出了离线检查漏掉的全流水线屏障和运行时除法。
+我用 [**Ascend Operator RAG**](https://github.com/supermeipork/ascend-operator-rag) 查两条数据流该怎样错开起始地址。给出公式和内存开销的段落排在**第 3**。在问题末尾加上「起始偏移」，它升到**第 2**。把这四个字移到句首，它排到了**第 1**。
 
-我保留同一份索引，只加上 Tree-sitter C++ 解析器。静态检查从 **8/10** 变为 **10/10**，其余 60 项的命中数不变。差别在于代码分析器能判断一条语句是否在循环内。
-
-[复现实验](https://github.com/supermeipork/ascend-operator-rag/tree/main/docs/evaluation) · [循环检查源码](https://github.com/supermeipork/ascend-operator-rag/blob/main/src/ascend_rag/ast_auditor.py#L298-L334) · [原始结果](https://github.com/supermeipork/ascend-operator-rag/blob/main/docs/evaluation/tree-sitter.json)
+后两次的向量分都是 **0.335**。差别出在全文检索，[分词后只取前 18 个去重词项](https://github.com/supermeipork/ascend-operator-rag/blob/main/src/ascend_rag/retrieval.py#L176-L181)。[看八次检索的排名和复现代码](https://github.com/supermeipork/ascend-operator-rag/blob/main/docs/evaluation/retrieval.md)
 
 <details>
-<summary><strong>都命中了，为什么还要读第三条结果？</strong></summary>
-
-有一道题问两条数据流同时访问片上缓存时，怎样错开起始地址。
+<summary><strong>原问的第一条结果就命中了关键词，为什么还要往下读？</strong></summary>
 
 [第一条结果](https://github.com/supermeipork/ascend-operator-rag/blob/main/vendor/ascend-operator-rag-codex/corpus/C-enhanced/06-padv3grad.md?plain=1#L58-L65)里出现了关键词，讲的是某个算子为什么慢。[第三条结果](https://github.com/supermeipork/ascend-operator-rag/blob/main/vendor/ascend-operator-rag-codex/corpus/A-local/fundamentals/bank-conflict-and-span-professional-guide.md?plain=1#L155-L168)才给出偏移公式和额外内存开销。
 
 这套回归测试检查预设词是否出现。判断模型有没有答对，还得看引用的段落能否支撑结论。
 
 </details>
+
+## 头图里的两格橙色
+
+每一格代表一个回归用例。首次跑完 70 项，漏掉了循环内的全流水线屏障和运行时除法。我保留同一份索引，加入 Tree-sitter C++ 解析器，让检查器能辨认循环体。静态检查从 **8/10** 变为 **10/10**，其余 60 项的命中数不变。
+
+[复现实验](https://github.com/supermeipork/ascend-operator-rag/tree/main/docs/evaluation) · [循环检查源码](https://github.com/supermeipork/ascend-operator-rag/blob/main/src/ascend_rag/ast_auditor.py#L298-L334) · [原始结果](https://github.com/supermeipork/ascend-operator-rag/blob/main/docs/evaluation/tree-sitter.json)
 
 ## 当智能体开始改代码
 
