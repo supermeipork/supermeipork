@@ -3,7 +3,14 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assets = path.resolve(__dirname, '../assets');
 fs.mkdirSync(assets, { recursive: true });
-const write = (file, source) => fs.writeFileSync(path.join(assets, file + '.svg'), source + '\n');
+function write(file, source) {
+  fs.mkdirSync(path.join(assets, 'still'), { recursive: true });
+  const filename = file + '.svg';
+  fs.writeFileSync(path.join(assets, filename), source + '\n');
+  // An image proxy can drop the #still fragment. Supply the composed first frame separately.
+  const still = source.replace(/<style>[\s\S]*?<\/style>/, '');
+  fs.writeFileSync(path.join(assets, 'still', filename), still + '\n');
+}
 function sheet(name, x = 0) {
   const data = fs.readFileSync(path.join(__dirname, name + '.webp')).toString('base64');
   return '<image x="' + x + '" width="2172" height="724" xlink:href="data:image/webp;base64,' + data + '"/>';
