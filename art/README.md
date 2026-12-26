@@ -4,7 +4,7 @@
 
 The little pig brought a laptop to a black hole. The pelican took the scenic route.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/supermeipork/supermeipork/main/assets/seaside.svg#still"><img src="../assets/seaside.svg" alt="A scarf-wearing pelican cycles along a coastline at sunset."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@03f6ccc02d0f22aa72a9af5bd022c3e76f736525/assets/still/seaside.svg"><img src="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@28b5bdc651c6756a2e0123a4ab2528c1293f2fca/assets/seaside.svg" alt="A scarf-wearing pelican cycles along a coastline at sunset."></picture>
 
 ## How the pelican pedals
 
@@ -27,4 +27,10 @@ node art/banner.cjs
 node art/ride.cjs
 ```
 
-Try changing `phrases` in [banner.cjs](banner.cjs). Each line gets five seconds. With reduced motion enabled, a picture source selects the same SVG with a `#still` fragment. The greeting stays visible and the pelican stops by the sea.
+Try changing `phrases` in [banner.cjs](banner.cjs). Each line gets five seconds. The generators also write [static frames](../assets/still) for readers who prefer reduced motion. The greeting stays visible and the pelican stops by the sea.
+
+## Publish a change
+
+The profile loads SVGs from this repository through jsDelivr. Each URL includes the commit that last changed that file. GitHub can cache the illustrations independently, and a visitor can still read the old version while the new one is being drawn.
+
+After committing and pushing the generated assets, run `node art/link.cjs` from a full clone. Review and commit the updated image links in both profile languages and this page. For a fork, change the repository name in [link.cjs](link.cjs) first.

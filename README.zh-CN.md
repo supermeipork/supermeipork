@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/supermeipork/supermeipork/tree/main/art" title="看看这些像素是怎么动起来的"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/supermeipork/supermeipork/main/assets/night-shift.svg#still"><img width="100%" src="assets/night-shift.svg" alt="supermeipork，一只在黑洞边上敲代码的宇航小猪。点击查看动画源码。"></picture></a>
+  <a href="https://github.com/supermeipork/supermeipork/tree/main/art" title="看看这些像素是怎么动起来的"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@03f6ccc02d0f22aa72a9af5bd022c3e76f736525/assets/still/night-shift.svg"><img width="100%" src="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@28b5bdc651c6756a2e0123a4ab2528c1293f2fca/assets/night-shift.svg" alt="supermeipork，一只在黑洞边上敲代码的宇航小猪。点击查看动画源码。"></picture></a>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/supermeipork/ascend-operator-rag" title="翻翻昇腾文档、代码和调优笔记"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/supermeipork/supermeipork/main/assets/operator-rag.svg#still"><img width="33%" src="assets/operator-rag.svg" alt="Operator RAG，查昇腾算子资料和源码"></picture></a><a href="https://github.com/supermeipork/piultra" title="改坏了会自己回滚的编码智能体"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/supermeipork/supermeipork/main/assets/piultra.svg#still"><img width="33%" src="assets/piultra.svg" alt="PiUltra，能验证和回滚补丁的编码智能体"></picture></a><a href="https://github.com/supermeipork/eye-simulation-mouse" title="动头移动光标，眨眼就是单击"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/supermeipork/supermeipork/main/assets/eye-mouse.svg#still"><img width="33%" src="assets/eye-mouse.svg" alt="Eye Mouse，用头部动作移动鼠标，眨眼点击"></picture></a>
+  <a href="https://github.com/supermeipork/ascend-operator-rag" title="翻翻昇腾文档、代码和调优笔记"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@03f6ccc02d0f22aa72a9af5bd022c3e76f736525/assets/still/operator-rag.svg"><img width="33%" src="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@28b5bdc651c6756a2e0123a4ab2528c1293f2fca/assets/operator-rag.svg" alt="Operator RAG，查昇腾算子资料和源码"></picture></a><a href="https://github.com/supermeipork/piultra" title="改坏了会自己回滚的编码智能体"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@03f6ccc02d0f22aa72a9af5bd022c3e76f736525/assets/still/piultra.svg"><img width="33%" src="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@28b5bdc651c6756a2e0123a4ab2528c1293f2fca/assets/piultra.svg" alt="PiUltra，能验证和回滚补丁的编码智能体"></picture></a><a href="https://github.com/supermeipork/eye-simulation-mouse" title="动头移动光标，眨眼就是单击"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@03f6ccc02d0f22aa72a9af5bd022c3e76f736525/assets/still/eye-mouse.svg"><img width="33%" src="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@28b5bdc651c6756a2e0123a4ab2528c1293f2fca/assets/eye-mouse.svg" alt="Eye Mouse，用头部动作移动鼠标，眨眼点击"></picture></a>
 </p>
 
 <p align="center">
@@ -15,5 +15,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/supermeipork/pelican-bike" title="没错，这只鹈鹕也有自己的仓库。"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/supermeipork/supermeipork/main/assets/seaside.svg#still"><img width="100%" src="assets/seaside.svg" alt="一只在海边骑车的鹈鹕。点击进入 pelican-bike。"></picture></a>
+  <a href="https://github.com/supermeipork/pelican-bike" title="没错，这只鹈鹕也有自己的仓库。"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@03f6ccc02d0f22aa72a9af5bd022c3e76f736525/assets/still/seaside.svg"><img width="100%" src="https://cdn.jsdelivr.net/gh/supermeipork/supermeipork@28b5bdc651c6756a2e0123a4ab2528c1293f2fca/assets/seaside.svg" alt="一只在海边骑车的鹈鹕。点击进入 pelican-bike。"></picture></a>
 </p>
