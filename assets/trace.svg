@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title desc">
+  <title id="title">supermeipork · AI applications, agents and RAG</title>
+  <desc id="desc">Seven rows of ten checks. The two amber tiles mark cases 64 and 65, recovered with the C++ syntax tree.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".28">
+      <stop stop-color="#091f3b"/><stop offset="1" stop-color="#113d56"/>
+    </linearGradient>
+    <linearGradient id="tile" x2="0" y2="1">
+      <stop stop-color="#e1fff5"/><stop offset="1" stop-color="#6ae0c7"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="0" y2="1">
+      <stop stop-color="#ffe995"/><stop offset="1" stop-color="#ffae50"/>
+    </linearGradient>
+    <path id="key" d="M4 0h22q4 0 4 4v17q0 4-4 4H4q-4 0-4-4V4Q0 0 4 0Z"/>
+    <g id="pair">
+      <use xlink:href="#key"/><use xlink:href="#key" x="38"/>
+    </g>
+    <g id="five">
+      <use xlink:href="#pair"/><use xlink:href="#pair" x="76"/><use xlink:href="#key" x="152"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#five"/><use xlink:href="#five" x="190"/>
+    </g>
+    <g id="ordinary" fill="url(#tile)">
+      <use xlink:href="#row" opacity=".28"/>
+      <use xlink:href="#row" y="35" opacity=".42"/>
+      <use xlink:href="#row" y="70" opacity=".56"/>
+      <use xlink:href="#row" y="105" opacity=".7"/>
+      <use xlink:href="#row" y="140" opacity=".84"/>
+      <use xlink:href="#row" y="175" opacity=".94"/>
+      <use xlink:href="#pair" y="210"/><use xlink:href="#key" x="76" y="210"/>
+      <use xlink:href="#five" x="190" y="210"/>
+    </g>
+    <g id="changed">
+      <use xlink:href="#key" fill="url(#accent)"/>
+      <path d="M9 12h12m-6-6v12" fill="none" stroke="#452b11" stroke-width="2.8"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion:no-preference){
+        .lift {animation:lift 1.8s .5s cubic-bezier(.22,.86,.36,1) both}
+        .next {animation-delay:.72s}
+        @keyframes lift {0%{transform:translateY(0)} 50%{transform:translateY(-5px)} 100%{transform:translateY(0)}}
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="308" rx="20" fill="url(#field)"/>
+  <!-- Custom lowercase wordmark. -->
+  <g transform="translate(59 111) scale(.99)" fill="none" stroke="#f0faf9" stroke-width="10" stroke-linejoin="round">
+    <path d="M41 13C39-3 3-4 3 13c0 16 38 7 38 24 0 18-38 17-40 1"/>
+    <path d="M57 0v29q0 21 18 21 20 0 20-24V0m0 15v36"/>
+    <path id="p" d="M114 0v72m0-47a22 25 0 1 0 44 0 22 25 0 1 0-44 0"/>
+    <path id="e" d="M174 25h43C217-9 173-9 173 25c0 29 31 32 42 15"/>
+    <path id="r" d="M233 0v51m0-26q0-25 26-25"/>
+    <path d="M273 0v51m0-29c0-28 35-30 35-4v33m0-29c0-28 35-30 35-4v33"/>
+    <use xlink:href="#e" x="185"/>
+    <path d="M420 0v51"/>
+    <circle cx="420" cy="-17" r="6.8" fill="#ffbd65" stroke="none"/>
+    <use xlink:href="#p" x="326"/>
+    <ellipse cx="522" cy="25" rx="23" ry="25"/>
+    <use xlink:href="#r" x="328"/>
+    <path d="M601-20v71m0-19 36-33m-22 21 24 31"/>
+  </g>
+  <text x="58" y="241" fill="#bde9e3" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="500">AI applications   ·   Agents   ·   RAG</text>
+  <g transform="translate(858 36) skewX(-25) scale(.82 1)">
+    <use xlink:href="#ordinary"/>
+    <g transform="translate(114 210)"><use class="lift" xlink:href="#changed"/></g>
+    <g transform="translate(152 210)"><use class="lift next" xlink:href="#changed"/></g>
+  </g>
+</svg>
