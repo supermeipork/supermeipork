@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://github.com/supermeipork/WordTrail">WordTrail</a></strong> · <a href="https://english.zhongmengdong.tech/" title="10,313 English words with Chinese definitions and audio">Try a vocabulary question&nbsp;↗</a><br>
   <a href="https://github.com/supermeipork/image-description">Image Q&amp;A</a> · <a href="https://github.com/supermeipork/cannsubmit-mcp" title="CANNSubmit MCP">MCP</a> · <a href="https://github.com/supermeipork?tab=repositories">All repos&nbsp;↗</a>
 </p>
 

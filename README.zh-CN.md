@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://github.com/supermeipork/WordTrail">WordTrail</a></strong> · <a href="https://english.zhongmengdong.tech/" title="四级、六级、雅思、托福 · 10,313 个单词与发音">试答一道英语词汇题&nbsp;↗</a><br>
   <a href="https://github.com/supermeipork/image-description">图像问答</a> · <a href="https://github.com/supermeipork/cannsubmit-mcp">判题 MCP</a> · <a href="https://github.com/supermeipork?tab=repositories">全部仓库&nbsp;↗</a>
 </p>
 
